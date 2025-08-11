@@ -5,6 +5,7 @@ This project implements Decision Tree and Random Forest classifiers using the He
 The goal is to predict the presence of heart disease based on various patient health parameters.
 
 Steps Covered
+
 1.Data Exploration & Preprocessing – Loading dataset, splitting into training/testing sets.
 
 2.Decision Tree Model – Training, evaluation, and visualization of the tree.
